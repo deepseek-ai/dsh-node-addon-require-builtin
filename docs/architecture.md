@@ -121,7 +121,7 @@ profile from two values compiled into the loaded runtime: the Node version from
 |---|---|---:|
 | Node 20/22/24 | untagged overload | n/a |
 | Node 26+ | tagged overload | `kPerContextData=2` |
-| Electron 43.0.0, 44.0.0, 44.7.0, 45.0.0-alpha.6 | tagged overload | default `0` |
+| Electron 43.0.0, 44.0.0, 44.7.0, 44.11.5, 45.0.0-alpha.6 | tagged overload | default `0` |
 
 Electron is identified by V8's compiled `-electron.` embedder suffix and then
 matched against the exact Node/V8 pair for each supported release. These values
@@ -145,8 +145,9 @@ a null result does not trigger another getter call.
 
 The profile chooses the calling convention only. Realm field offsets remain
 runtime facts decoded from `PrincipalRealm::builtin_module_require()` machine
-code: Electron 43 currently yields `0x1b8`, while 44/45 yield `0x1c0` on the
-inspected builds. No version-to-offset table exists in the implementation.
+code: Electron 43 and 44.7.0 yield `0x1b8`, while 44.0.0, 44.11.5, and 45 yield
+`0x1c0` on the inspected builds. No version-to-offset table exists in the
+implementation.
 
 ### `nodeabi`
 

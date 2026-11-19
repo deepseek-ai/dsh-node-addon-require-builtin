@@ -185,6 +185,12 @@ int main() {
       0,
       "electron-44.7 tagged default=0");
   ExpectProfile(
+      "Electron 44.11.5 native fingerprint",
+      {24, 22, 3, "15.2.124.45-electron.0"},
+      narb::EmbedderDataAbi::kTagged,
+      0,
+      "electron-44.11 tagged default=0");
+  ExpectProfile(
       "Electron 45 native fingerprint",
       {24, 21, 0, "15.4.80-electron.0"},
       narb::EmbedderDataAbi::kTagged,

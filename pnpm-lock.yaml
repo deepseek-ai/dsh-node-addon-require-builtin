@@ -17,6 +17,9 @@ importers:
       electron-44:
         specifier: npm:electron@44.0.0
         version: electron@44.0.0
+      electron-44-11:
+        specifier: npm:electron@44.11.5
+        version: electron@44.11.5
       electron-44-7:
         specifier: npm:electron@44.7.0
         version: electron@44.7.0
@@ -414,6 +417,11 @@ packages:
     engines: {node: '>= 22.12.0'}
     hasBin: true
 
+  electron@44.11.5:
+    resolution: {integrity: sha512-FgtBBAgWRyT/k2LbXDvlnHQRtc35sfp4UaWjYvktsh2HWWYSnfA/DnYGEOxQUZXpcp4EELj37x5zSSrh585nwg==}
+    engines: {node: '>= 22.12.0'}
+    hasBin: true
+
   electron@44.7.0:
     resolution: {integrity: sha512-aUq9/zLAAFYc+a9gy6cd0C3Y/N/RmovLCD8TV8LhIzNhuND6HEgsu96jJz9cbAxvckSPv+Trf2PKEjktoZgFkw==}
     engines: {node: '>= 22.12.0'}
@@ -665,6 +673,14 @@ snapshots:
       - supports-color
 
   electron@44.0.0:
+    dependencies:
+      '@electron-internal/extract-zip': 1.0.5
+      '@electron/get': 5.1.0
+      '@types/node': 24.13.2
+    transitivePeerDependencies:
+      - supports-color
+
+  electron@44.11.5:
     dependencies:
       '@electron-internal/extract-zip': 1.0.5
       '@electron/get': 5.1.0
