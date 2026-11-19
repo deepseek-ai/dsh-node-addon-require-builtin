@@ -1,6 +1,6 @@
 {
   "name": "node-addon-require-builtin-linux-x64-musl",
-  "version": "0.1.9",
+  "version": "0.1.10",
   "description": "Prebuilt linux-x64-musl native addon package for node-addon-require-builtin.",
   "main": "./index.js",
   "publishConfig": {
